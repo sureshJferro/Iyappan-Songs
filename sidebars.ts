@@ -83,7 +83,17 @@ export default {
     'SwamiSaranam/vararaya_vararu',//49
     'SwamiSaranam/sendhura_pottu',//50
     'SwamiSaranam/mannavanae_mani',//51
-      'SwamiSaranam/sandhanam',//53
+    'SwamiSaranam/sandhanam',//53
+    'SwamiSaranam/sathya_jothi',//54
+    'SwamiSaranam/pachapull_pavalapulla',//55
+    'SwamiSaranam/sastha_panchagam',//56
+    'SwamiSaranam/pachaimayil',//57
+    'SwamiSaranam/pasi_padandha',//58
+    'SwamiSaranam/odivaa_muruga',//59
+    'SwamiSaranam/malayam_malaialaga',//60
+    'SwamiSaranam/nilavil_oliveesum',//61
+    'SwamiSaranam/villali_veeranae',//62
+    'SwamiSaranam/thalladi_thalladi',//63
 
   ],
   tutorialSidebar1: [
