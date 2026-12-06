@@ -88,7 +88,7 @@ export default {
     'SwamiSaranam/pachapull_pavalapulla',//55
     'SwamiSaranam/pachaimayil',//56
     'SwamiSaranam/pasi_padandha',//57
-    'SwamiSaranam/odivaa_muruga',//58
+    //'SwamiSaranam/odivaa_muruga',//58
     'SwamiSaranam/malayam_malaialaga',//59
     'SwamiSaranam/nilavil_oliveesum',//60
     'SwamiSaranam/villali_veeranae',//61
