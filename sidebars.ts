@@ -83,12 +83,14 @@ export default {
     'SwamiSaranam/vararaya_vararu',//49
     'SwamiSaranam/sendhura_pottu',//50
     'SwamiSaranam/mannavanae_mani',//51
+      'SwamiSaranam/sandhanam',//53
 
   ],
   tutorialSidebar1: [
-    'Karupasamy/karupu_uoruvam_pondavaram',
-    'Karupasamy/enga_karupasamy',
-    'Karupasamy/anga_idi_mulangudhu',
-    'Karupasamy/karupan_alaipu'
+    'Karupasamy/karupu_uoruvam_pondavaram', //1
+    'Karupasamy/enga_karupasamy',//2
+    'Karupasamy/anga_idi_mulangudhu',//3
+    'Karupasamy/karupan_alaipu',//4
+      'Karupasamy/petral'//5
   ]
 };
