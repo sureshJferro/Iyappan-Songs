@@ -92,7 +92,7 @@ export default {
     'SwamiSaranam/malayam_malaialaga',//59
     'SwamiSaranam/nilavil_oliveesum',//60
     //'SwamiSaranam/villali_veeranae',//61
-    'SwamiSaranam/thalladi_thalladi',//62
+    //'SwamiSaranam/thalladi_thalladi',//62
    'SwamiSaranam/vaa_muruga_vaa',//63
 
   ],
